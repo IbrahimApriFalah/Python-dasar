@@ -134,3 +134,69 @@ while i <= sisi:
   i += 1
 
 print("\n")
+
+##segitiga sama kaki ke samping kanan
+#menggunakan for
+sisi = 5
+
+for i in range(1, sisi + 1):
+  print("*" * i)
+
+for i in range(sisi - 1, 0, -1):
+  print("*" * i)
+
+print("\n")
+
+#menggunakan while
+sisi = 5
+i = 1
+
+while i <= sisi:
+  print("*" * i)
+  i += 1
+
+i = sisi - 1
+
+while i > 0:
+  print("*" * i)
+  i -= 1
+  
+
+print("\n")
+
+
+##segitiga sama kaki ke samping kiri
+#menggunakan for
+sisi = 5
+
+for i in range(1, sisi + 1):
+  jumlah_spasi = sisi - i
+
+  print(" " * jumlah_spasi + "*" * i)
+
+for i in range(sisi - 1, 0, -1):
+  jumlah_spasi = sisi - i
+
+  print(" " * jumlah_spasi + "*" * i)
+
+print("\n")
+
+#menggunakan while
+sisi = 5
+i = 1
+
+while i <= sisi:
+  jumlah_spasi = sisi - i
+
+  print(" " * jumlah_spasi + "*" * i)
+  i += 1
+
+i = sisi - 1
+
+while i > 0:
+  jumlah_spasi = sisi - i
+
+  print(" " * jumlah_spasi + "*" * i)
+  i -= 1
+
+print("\n")
